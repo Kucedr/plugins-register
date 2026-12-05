@@ -255,23 +255,6 @@
       ]
     },
     {
-      "id": "kling",
-      "name": "Kuaishou / Kling AI",
-      "description": "Kling video, image, and audio generation.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
-      "path": "plugins/kling",
-      "ref": "kling-v1.1.1",
-      "author": {
-        "name": "Harald Bregu"
-      },
-      "homepage": "https://klingai.com",
-      "tags": [
-        "image",
-        "video",
-        "audio"
-      ]
-    },
-    {
       "id": "microsoft",
       "name": "Microsoft",
       "description": "Microsoft 365 MCP servers for Outlook, Teams, OneDrive, SharePoint, Word, and Learn.",
