@@ -491,24 +491,6 @@
         "stt",
         "realtime"
       ]
-    },
-    {
-      "id": "zai",
-      "name": "Z.ai / Zhipu AI",
-      "description": "GLM chat models, plus image, video, and speech-to-text.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
-      "path": "plugins/zai",
-      "ref": "zai-v1.1.1",
-      "author": {
-        "name": "Harald Bregu"
-      },
-      "homepage": "https://z.ai",
-      "tags": [
-        "llm",
-        "image",
-        "video",
-        "stt"
-      ]
     }
   ]
 }
