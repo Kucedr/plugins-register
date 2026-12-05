@@ -8,7 +8,7 @@ own git repository, owned by its own developer, on any host (GitHub, GitLab, Bit
 Fetch the generated index (rebuilt by CI on every merge to `main`):
 
 ```
-https://raw.githubusercontent.com/HaraldBregu/plugins-register/main/index.json
+https://raw.githubusercontent.com/Kucedr/plugins-register/main/index.json
 ```
 
 ```json
