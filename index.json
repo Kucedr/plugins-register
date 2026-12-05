@@ -32,22 +32,6 @@
       ]
     },
     {
-      "id": "cartesia",
-      "name": "Cartesia",
-      "description": "Low-latency speech-to-text and text-to-speech voices.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
-      "path": "plugins/cartesia",
-      "ref": "cartesia-v1.1.1",
-      "author": {
-        "name": "Harald Bregu"
-      },
-      "homepage": "https://cartesia.ai",
-      "tags": [
-        "tts",
-        "stt"
-      ]
-    },
-    {
       "id": "cloudflare",
       "name": "Cloudflare",
       "description": "Cloudflare R2 object storage for files.",
