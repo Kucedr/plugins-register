@@ -17,22 +17,6 @@
       ]
     },
     {
-      "id": "black-forest-labs",
-      "name": "Black Forest Labs",
-      "description": "FLUX models for image generation and editing, plus video.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
-      "path": "plugins/black-forest-labs",
-      "ref": "black-forest-labs-v1.1.1",
-      "author": {
-        "name": "Harald Bregu"
-      },
-      "homepage": "https://bfl.ai",
-      "tags": [
-        "image",
-        "video"
-      ]
-    },
-    {
       "id": "bootstrap",
       "name": "Bootstrap",
       "description": "Core plugin with the built-in apps, MCP servers, skills, scripts, and modes.",
@@ -91,22 +75,6 @@
       "homepage": "https://www.cloudflare.com",
       "tags": [
         "storage"
-      ]
-    },
-    {
-      "id": "cohere",
-      "name": "Cohere",
-      "description": "Command chat models and speech-to-text.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
-      "path": "plugins/cohere",
-      "ref": "cohere-v1.1.1",
-      "author": {
-        "name": "Harald Bregu"
-      },
-      "homepage": "https://cohere.com",
-      "tags": [
-        "llm",
-        "stt"
       ]
     },
     {
