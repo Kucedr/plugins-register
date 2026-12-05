@@ -1,0 +1,16 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Cohere",
+  "description": "Command chat models and speech-to-text.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/cohere",
+  "ref": "cohere-v1.1.1",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://cohere.com",
+  "tags": [
+    "llm",
+    "stt"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "OpenAI",
+  "description": "GPT models for chat, images, speech, realtime voice, and embeddings.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/openai",
+  "ref": "openai-v1.2.2",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://openai.com",
+  "tags": [
+    "llm",
+    "image",
+    "tts",
+    "stt",
+    "realtime",
+    "embedding"
+  ]
+}

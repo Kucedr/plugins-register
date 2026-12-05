@@ -1,0 +1,17 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "ElevenLabs",
+  "description": "Lifelike voices, transcription, music, and sound effects.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/elevenlabs",
+  "ref": "elevenlabs-v1.2.1",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://elevenlabs.io",
+  "tags": [
+    "audio",
+    "tts",
+    "stt"
+  ]
+}

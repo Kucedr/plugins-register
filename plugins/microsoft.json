@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Microsoft",
+  "description": "Microsoft 365 MCP servers for Outlook, Teams, OneDrive, SharePoint, Word, and Learn.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/microsoft",
+  "ref": "microsoft-v1.1.1",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://www.microsoft.com",
+  "tags": [
+    "mcp"
+  ]
+}

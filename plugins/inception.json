@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Inception",
+  "description": "Mercury diffusion language models for text generation.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/inception",
+  "ref": "inception-v1.0.3",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://www.inceptionlabs.ai",
+  "tags": [
+    "llm"
+  ]
+}

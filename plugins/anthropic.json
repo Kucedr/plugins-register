@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Anthropic",
+  "description": "Claude chat models for writing, coding, and analysis.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/anthropic",
+  "ref": "anthropic-v1.1.1",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://www.anthropic.com",
+  "tags": [
+    "llm"
+  ]
+}

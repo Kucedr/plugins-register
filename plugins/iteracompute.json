@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "IteraCompute",
+  "description": "Open and frontier models through one OpenAI-compatible API.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/iteracompute",
+  "ref": "iteracompute-v1.1.1",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://iteracompute.com",
+  "tags": [
+    "llm"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "xAI",
+  "description": "Grok models for chat, images, video, and voice.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/xai",
+  "ref": "xai-v1.2.2",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://x.ai",
+  "tags": [
+    "llm",
+    "image",
+    "video",
+    "tts",
+    "stt",
+    "realtime"
+  ]
+}

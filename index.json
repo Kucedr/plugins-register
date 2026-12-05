@@ -2,17 +2,559 @@
   "version": 1,
   "plugins": [
     {
-      "id": "example-plugin",
-      "name": "Example Plugin",
-      "description": "Reference entry showing the format. Replace or delete once real plugins are registered.",
-      "repository": "https://github.com/octocat/Hello-World.git",
+      "id": "anthropic",
+      "name": "Anthropic",
+      "description": "Claude chat models for writing, coding, and analysis.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/anthropic",
+      "ref": "anthropic-v1.1.1",
       "author": {
-        "name": "Example Developer",
-        "github": "octocat"
+        "name": "Harald Bregu"
       },
-      "license": "MIT",
+      "homepage": "https://www.anthropic.com",
       "tags": [
-        "example"
+        "llm"
+      ]
+    },
+    {
+      "id": "black-forest-labs",
+      "name": "Black Forest Labs",
+      "description": "FLUX models for image generation and editing, plus video.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/black-forest-labs",
+      "ref": "black-forest-labs-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://bfl.ai",
+      "tags": [
+        "image",
+        "video"
+      ]
+    },
+    {
+      "id": "bootstrap",
+      "name": "Bootstrap",
+      "description": "Core plugin with the built-in apps, MCP servers, skills, scripts, and modes.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/bootstrap",
+      "ref": "bootstrap-v1.4.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://github.com/Kucedr/kucedr-plugins/tree/main/plugins/bootstrap",
+      "tags": [
+        "core"
+      ]
+    },
+    {
+      "id": "brave",
+      "name": "Brave",
+      "description": "Brave Search for private, independent web results.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/brave",
+      "ref": "brave-v1.0.2",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://brave.com/search/",
+      "tags": [
+        "search"
+      ]
+    },
+    {
+      "id": "cartesia",
+      "name": "Cartesia",
+      "description": "Low-latency speech-to-text and text-to-speech voices.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/cartesia",
+      "ref": "cartesia-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://cartesia.ai",
+      "tags": [
+        "tts",
+        "stt"
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "description": "Cloudflare R2 object storage for files.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/cloudflare",
+      "ref": "cloudflare-v1.1.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://www.cloudflare.com",
+      "tags": [
+        "storage"
+      ]
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "description": "Command chat models and speech-to-text.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/cohere",
+      "ref": "cohere-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://cohere.com",
+      "tags": [
+        "llm",
+        "stt"
+      ]
+    },
+    {
+      "id": "deepgram",
+      "name": "Deepgram",
+      "description": "Fast speech-to-text transcription and text-to-speech.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/deepgram",
+      "ref": "deepgram-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://deepgram.com",
+      "tags": [
+        "tts",
+        "stt",
+        "realtime"
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "description": "DeepSeek chat and reasoning models.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/deepseek",
+      "ref": "deepseek-v1.2.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://www.deepseek.com",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "description": "Lifelike voices, transcription, music, and sound effects.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/elevenlabs",
+      "ref": "elevenlabs-v1.2.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://elevenlabs.io",
+      "tags": [
+        "audio",
+        "tts",
+        "stt"
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "description": "GitHub MCP server for repositories, issues, and pull requests.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/github",
+      "ref": "github-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://github.com",
+      "tags": [
+        "mcp"
+      ]
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "description": "GitLab MCP server for projects, issues, and merge requests.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/gitlab",
+      "ref": "gitlab-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://about.gitlab.com",
+      "tags": [
+        "mcp"
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "description": "Gemini models for chat, images, video, speech, and embeddings, plus Gmail, Calendar, Drive, and Contacts.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/google",
+      "ref": "google-v1.2.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://gemini.google.com",
+      "tags": [
+        "llm",
+        "image",
+        "video",
+        "audio",
+        "tts",
+        "stt",
+        "realtime",
+        "embedding",
+        "mcp"
+      ]
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "description": "Open models from many inference providers through the Hugging Face router.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/huggingface",
+      "ref": "huggingface-v1.0.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://huggingface.co",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "ideogram",
+      "name": "Ideogram",
+      "description": "Image generation with accurate text rendering.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/ideogram",
+      "ref": "ideogram-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://ideogram.ai",
+      "tags": [
+        "image"
+      ]
+    },
+    {
+      "id": "inception",
+      "name": "Inception",
+      "description": "Mercury diffusion language models for text generation.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/inception",
+      "ref": "inception-v1.0.3",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://www.inceptionlabs.ai",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "iteracompute",
+      "name": "IteraCompute",
+      "description": "Open and frontier models through one OpenAI-compatible API.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/iteracompute",
+      "ref": "iteracompute-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://iteracompute.com",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "jina",
+      "name": "Jina AI",
+      "description": "Embedding models for search and retrieval.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/jina",
+      "ref": "jina-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://jina.ai",
+      "tags": [
+        "embedding"
+      ]
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "description": "Kimi chat models with long context.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/kimi",
+      "ref": "kimi-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://www.kimi.com",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "kling",
+      "name": "Kuaishou / Kling AI",
+      "description": "Kling video, image, and audio generation.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/kling",
+      "ref": "kling-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://klingai.com",
+      "tags": [
+        "image",
+        "video",
+        "audio"
+      ]
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "description": "Microsoft 365 MCP servers for Outlook, Teams, OneDrive, SharePoint, Word, and Learn.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/microsoft",
+      "ref": "microsoft-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://www.microsoft.com",
+      "tags": [
+        "mcp"
+      ]
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "description": "MiniMax chat, video, image, speech, and music models.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/minimax",
+      "ref": "minimax-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://www.minimax.io",
+      "tags": [
+        "llm",
+        "image",
+        "video",
+        "audio",
+        "tts",
+        "stt"
+      ]
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "description": "Mistral chat models, embeddings, and voice.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/mistral",
+      "ref": "mistral-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://mistral.ai",
+      "tags": [
+        "llm",
+        "tts",
+        "stt",
+        "embedding"
+      ]
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "description": "Notion MCP server for pages and databases.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/notion",
+      "ref": "notion-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://www.notion.com",
+      "tags": [
+        "mcp"
+      ]
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "description": "Run open models locally on your machine.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/ollama",
+      "ref": "ollama-v1.0.2",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://ollama.com",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "description": "GPT models for chat, images, speech, realtime voice, and embeddings.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/openai",
+      "ref": "openai-v1.2.2",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://openai.com",
+      "tags": [
+        "llm",
+        "image",
+        "tts",
+        "stt",
+        "realtime",
+        "embedding"
+      ]
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "description": "Hundreds of models from every major provider through one API.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/openrouter",
+      "ref": "openrouter-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://openrouter.ai",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "pika",
+      "name": "Pika",
+      "description": "Pika video generation with sound effects and voice.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/pika",
+      "ref": "pika-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://pika.art",
+      "tags": [
+        "video",
+        "audio",
+        "tts"
+      ]
+    },
+    {
+      "id": "pinecone",
+      "name": "Pinecone",
+      "description": "Pinecone vector database for knowledge search.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/pinecone",
+      "ref": "pinecone-v1.1.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://www.pinecone.io",
+      "tags": [
+        "database"
+      ]
+    },
+    {
+      "id": "qwen",
+      "name": "Alibaba / Qwen / Wan",
+      "description": "Qwen models for chat, images, video, speech, and embeddings.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/qwen",
+      "ref": "qwen-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://qwen.ai",
+      "tags": [
+        "llm",
+        "image",
+        "video",
+        "tts",
+        "stt",
+        "realtime",
+        "embedding"
+      ]
+    },
+    {
+      "id": "reka",
+      "name": "Reka AI",
+      "description": "Reka multimodal chat models.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/reka",
+      "ref": "reka-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://www.reka.ai",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "tavily",
+      "name": "Tavily",
+      "description": "Tavily web search built for AI agents.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/tavily",
+      "ref": "tavily-v1.0.2",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://tavily.com",
+      "tags": [
+        "search"
+      ]
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "description": "Grok models for chat, images, video, and voice.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/xai",
+      "ref": "xai-v1.2.2",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://x.ai",
+      "tags": [
+        "llm",
+        "image",
+        "video",
+        "tts",
+        "stt",
+        "realtime"
+      ]
+    },
+    {
+      "id": "zai",
+      "name": "Z.ai / Zhipu AI",
+      "description": "GLM chat models, plus image, video, and speech-to-text.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/zai",
+      "ref": "zai-v1.1.1",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://z.ai",
+      "tags": [
+        "llm",
+        "image",
+        "video",
+        "stt"
       ]
     }
   ]

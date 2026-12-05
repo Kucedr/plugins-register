@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "GitLab",
+  "description": "GitLab MCP server for projects, issues, and merge requests.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/gitlab",
+  "ref": "gitlab-v1.1.1",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://about.gitlab.com",
+  "tags": [
+    "mcp"
+  ]
+}

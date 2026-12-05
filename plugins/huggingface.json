@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Hugging Face",
+  "description": "Open models from many inference providers through the Hugging Face router.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/huggingface",
+  "ref": "huggingface-v1.0.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://huggingface.co",
+  "tags": [
+    "llm"
+  ]
+}

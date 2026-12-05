@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Tavily",
+  "description": "Tavily web search built for AI agents.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/tavily",
+  "ref": "tavily-v1.0.2",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://tavily.com",
+  "tags": [
+    "search"
+  ]
+}

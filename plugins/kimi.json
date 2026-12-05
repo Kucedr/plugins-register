@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Kimi",
+  "description": "Kimi chat models with long context.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/kimi",
+  "ref": "kimi-v1.1.1",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://www.kimi.com",
+  "tags": [
+    "llm"
+  ]
+}

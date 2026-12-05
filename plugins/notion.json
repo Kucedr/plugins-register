@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Notion",
+  "description": "Notion MCP server for pages and databases.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/notion",
+  "ref": "notion-v1.1.1",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://www.notion.com",
+  "tags": [
+    "mcp"
+  ]
+}
