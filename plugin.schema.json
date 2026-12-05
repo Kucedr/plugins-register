@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Plugin registry entry",
+  "type": "object",
+  "required": ["name", "description", "repository", "author"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "description": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "repository": {
+      "type": "string",
+      "description": "Public git URL of the plugin's own repository (any host).",
+      "pattern": "^https://[^\\s]+$"
+    },
+    "ref": { "type": "string", "description": "Optional branch, tag or commit to install from." },
+    "author": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "github": { "type": "string", "pattern": "^[A-Za-z0-9-]+$" },
+        "url": { "type": "string", "pattern": "^https://" }
+      }
+    },
+    "homepage": { "type": "string", "pattern": "^https://" },
+    "license": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "uniqueItems": true }
+  }
+}

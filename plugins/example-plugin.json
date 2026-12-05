@@ -1,0 +1,9 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Example Plugin",
+  "description": "Reference entry showing the format. Replace or delete once real plugins are registered.",
+  "repository": "https://github.com/octocat/Hello-World.git",
+  "author": { "name": "Example Developer", "github": "octocat" },
+  "license": "MIT",
+  "tags": ["example"]
+}
