@@ -11,7 +11,7 @@ const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const HTTPS = /^https:\/\/\S+$/;
 // Relative subfolder: segments without leading slash, '.' or '..'.
 const PATH = /^(?!\.\.?(\/|$))[^/\s]+(\/(?!\.\.?(\/|$))[^/\s]+)*$/;
-const RESERVED = new Set(['bootstrap']);
+const RESERVED = new Set(['bootstrap', 'multivac']);
 const KEYS = new Set(['$schema', 'name', 'description', 'repository', 'path', 'ref', 'author', 'homepage', 'license', 'tags']);
 
 export function validate(id, p) {

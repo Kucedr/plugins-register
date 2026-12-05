@@ -11,6 +11,8 @@ assert.ok(validate('p', { ...ok, tags: ['a', 'a'] }).length);
 assert.deepEqual(validate('p', { ...ok, path: 'plugins/foo' }), []);
 assert.ok(validate('bootstrap', ok).length);
 assert.ok(validate('p', { ...ok, name: ' Bootstrap ' }).length);
+assert.ok(validate('multivac', ok).length);
+assert.ok(validate('p', { ...ok, name: 'MultiVac' }).length);
 for (const path of ['/abs', '../up', 'a/../b', 'a//b', 'a/', '.', ''])
   assert.ok(validate('p', { ...ok, path }).length, path);
 console.log('ok');
