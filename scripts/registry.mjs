@@ -11,12 +11,14 @@ const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const HTTPS = /^https:\/\/\S+$/;
 // Relative subfolder: segments without leading slash, '.' or '..'.
 const PATH = /^(?!\.\.?(\/|$))[^/\s]+(\/(?!\.\.?(\/|$))[^/\s]+)*$/;
+const RESERVED = new Set(['bootstrap']);
 const KEYS = new Set(['$schema', 'name', 'description', 'repository', 'path', 'ref', 'author', 'homepage', 'license', 'tags']);
 
 export function validate(id, p) {
   const e = [];
   const str = (v) => typeof v === 'string' && v.trim().length > 0;
   if (!ID.test(id)) e.push('filename must be kebab-case: plugins/<id>.json');
+  if (RESERVED.has(id) || (str(p.name) && RESERVED.has(p.name.trim().toLowerCase()))) e.push(`"${id}": reserved name, not accepted`);
   for (const k of Object.keys(p)) if (!KEYS.has(k)) e.push(`unknown field "${k}"`);
   if (!str(p.name) || p.name.length > 80) e.push('name: required, max 80 chars');
   if (!str(p.description) || p.description.length > 300) e.push('description: required, max 300 chars');

@@ -9,6 +9,8 @@ assert.ok(validate('p', { ...ok, author: {} }).length);
 assert.ok(validate('p', { ...ok, extra: 1 }).length);
 assert.ok(validate('p', { ...ok, tags: ['a', 'a'] }).length);
 assert.deepEqual(validate('p', { ...ok, path: 'plugins/foo' }), []);
+assert.ok(validate('bootstrap', ok).length);
+assert.ok(validate('p', { ...ok, name: ' Bootstrap ' }).length);
 for (const path of ['/abs', '../up', 'a/../b', 'a//b', 'a/', '.', ''])
   assert.ok(validate('p', { ...ok, path }).length, path);
 console.log('ok');

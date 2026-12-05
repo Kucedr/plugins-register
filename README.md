@@ -54,7 +54,7 @@ subfolder if set (otherwise the repository root).
    { "name": "Acme Format", "repository": "https://github.com/acme/plugins.git", "path": "format", ... }
    ```
 
-   Each repository + `path` pair can be registered only once.
+   Each repository + `path` pair can be registered only once. The name `bootstrap` is reserved and is rejected as an id or `name`.
 3. Run `node scripts/registry.mjs --check-remote` locally (Node 20+, no install needed).
 4. Open a pull request. CI validates the entry and checks the repository is reachable.
 
