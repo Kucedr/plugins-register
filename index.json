@@ -390,23 +390,6 @@
       ]
     },
     {
-      "id": "pika",
-      "name": "Pika",
-      "description": "Pika video generation with sound effects and voice.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
-      "path": "plugins/pika",
-      "ref": "pika-v1.1.1",
-      "author": {
-        "name": "Harald Bregu"
-      },
-      "homepage": "https://pika.art",
-      "tags": [
-        "video",
-        "audio",
-        "tts"
-      ]
-    },
-    {
       "id": "pinecone",
       "name": "Pinecone",
       "description": "Pinecone vector database for knowledge search.",
