@@ -225,21 +225,6 @@
       ]
     },
     {
-      "id": "jina",
-      "name": "Jina AI",
-      "description": "Embedding models for search and retrieval.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
-      "path": "plugins/jina",
-      "ref": "jina-v1.1.1",
-      "author": {
-        "name": "Harald Bregu"
-      },
-      "homepage": "https://jina.ai",
-      "tags": [
-        "embedding"
-      ]
-    },
-    {
       "id": "kimi",
       "name": "Kimi",
       "description": "Kimi chat models with long context.",
