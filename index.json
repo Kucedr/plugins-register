@@ -422,27 +422,6 @@
       ]
     },
     {
-      "id": "qwen",
-      "name": "Alibaba / Qwen / Wan",
-      "description": "Qwen models for chat, images, video, speech, and embeddings.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
-      "path": "plugins/qwen",
-      "ref": "qwen-v1.1.1",
-      "author": {
-        "name": "Harald Bregu"
-      },
-      "homepage": "https://qwen.ai",
-      "tags": [
-        "llm",
-        "image",
-        "video",
-        "tts",
-        "stt",
-        "realtime",
-        "embedding"
-      ]
-    },
-    {
       "id": "tavily",
       "name": "Tavily",
       "description": "Tavily web search built for AI agents.",
