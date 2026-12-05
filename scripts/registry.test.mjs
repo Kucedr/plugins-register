@@ -8,4 +8,7 @@ assert.ok(validate('p', { ...ok, repository: 'git@github.com:a/b.git' }).length)
 assert.ok(validate('p', { ...ok, author: {} }).length);
 assert.ok(validate('p', { ...ok, extra: 1 }).length);
 assert.ok(validate('p', { ...ok, tags: ['a', 'a'] }).length);
+assert.deepEqual(validate('p', { ...ok, path: 'plugins/foo' }), []);
+for (const path of ['/abs', '../up', 'a/../b', 'a//b', 'a/', '.', ''])
+  assert.ok(validate('p', { ...ok, path }).length, path);
 console.log('ok');

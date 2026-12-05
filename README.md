@@ -20,7 +20,8 @@ https://raw.githubusercontent.com/HaraldBregu/plugins-register/main/index.json
 }
 ```
 
-Install a plugin by cloning its `repository` (at `ref` if set).
+Install a plugin by cloning its `repository` (at `ref` if set) and using the `path`
+subfolder if set (otherwise the repository root).
 
 ## Registering a plugin
 
@@ -42,6 +43,18 @@ Install a plugin by cloning its `repository` (at `ref` if set).
    ```
 
    Required: `name`, `description`, `repository` (public `https://` git URL), `author.name`.
+
+   **Several plugins in one repository?** Register each one with its own file and set
+   `path` to the plugin's folder inside the repo:
+
+   ```json
+   // plugins/acme-lint.json
+   { "name": "Acme Lint", "repository": "https://github.com/acme/plugins.git", "path": "lint", ... }
+   // plugins/acme-format.json
+   { "name": "Acme Format", "repository": "https://github.com/acme/plugins.git", "path": "format", ... }
+   ```
+
+   Each repository + `path` pair can be registered only once.
 3. Run `node scripts/registry.mjs --check-remote` locally (Node 20+, no install needed).
 4. Open a pull request. CI validates the entry and checks the repository is reachable.
 

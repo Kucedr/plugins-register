@@ -9,7 +9,9 @@ const dir = new URL('../plugins/', import.meta.url);
 const args = process.argv.slice(2);
 const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const HTTPS = /^https:\/\/\S+$/;
-const KEYS = new Set(['$schema', 'name', 'description', 'repository', 'ref', 'author', 'homepage', 'license', 'tags']);
+// Relative subfolder: segments without leading slash, '.' or '..'.
+const PATH = /^(?!\.\.?(\/|$))[^/\s]+(\/(?!\.\.?(\/|$))[^/\s]+)*$/;
+const KEYS = new Set(['$schema', 'name', 'description', 'repository', 'path', 'ref', 'author', 'homepage', 'license', 'tags']);
 
 export function validate(id, p) {
   const e = [];
@@ -19,6 +21,7 @@ export function validate(id, p) {
   if (!str(p.name) || p.name.length > 80) e.push('name: required, max 80 chars');
   if (!str(p.description) || p.description.length > 300) e.push('description: required, max 300 chars');
   if (!str(p.repository) || !HTTPS.test(p.repository)) e.push('repository: required https git URL');
+  if (p.path !== undefined && (!str(p.path) || !PATH.test(p.path))) e.push('path: relative folder inside the repo, e.g. "plugins/foo" (no leading /, no ..)');
   if (p.ref !== undefined && !str(p.ref)) e.push('ref: must be a non-empty string');
   if (!p.author || !str(p.author.name)) e.push('author.name: required');
   if (p.author?.github !== undefined && !/^[A-Za-z0-9-]+$/.test(p.author.github)) e.push('author.github: invalid username');
@@ -48,8 +51,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     try { p = JSON.parse(readFileSync(new URL(file, dir), 'utf8')); errors = validate(id, p); }
     catch (err) { errors = [`invalid JSON: ${err.message}`]; }
     if (!errors.length) {
-      const key = p.repository.toLowerCase().replace(/\.git$/, '').replace(/\/$/, '');
-      if (repos.has(key)) errors.push(`repository already registered by ${repos.get(key)}`);
+      // One repo may host many plugins, so uniqueness is repo + path.
+      const key = `${p.repository.toLowerCase().replace(/\/$/, '').replace(/\.git$/, '')}#${p.path ?? ''}`;
+      if (repos.has(key)) errors.push(`repository${p.path ? ` path "${p.path}"` : ''} already registered by ${repos.get(key)}`);
       repos.set(key, id);
       if (args.includes('--check-remote') && !remoteOk(p.repository, p.ref)) errors.push(`repository not reachable: ${p.repository}`);
     }

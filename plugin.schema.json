@@ -13,6 +13,11 @@
       "description": "Public git URL of the plugin's own repository (any host).",
       "pattern": "^https://[^\\s]+$"
     },
+    "path": {
+      "type": "string",
+      "description": "Folder of this plugin inside the repository, when one repository hosts several plugins.",
+      "pattern": "^(?!\\.\\.?(/|$))[^/\\s]+(/(?!\\.\\.?(/|$))[^/\\s]+)*$"
+    },
     "ref": { "type": "string", "description": "Optional branch, tag or commit to install from." },
     "author": {
       "type": "object",
